@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Taskify</title>
+</head>
+
+<body>
+
+    <!-- Nav bar start -->
+    <div id="nav-bar">
+        <nav id="navigation">
+
+            <div id="nav-btn">
+                <button class="navbtn"> <i class="fa-solid fa-bars "> </i> </button>
+                <button class="navbtn2"> <i class="fa-solid fa-xmark"></i> </button>
+            </div>
+
+            <h1 id="b-name" style="color: #F5F5DC;">Taskify</h1>
+
+            <div id="links">
+                <a class="hhome" href="#home">Home</a>
+                <a class="aabout" href="#about">About</a>
+                <a class="loginSignup" href="#">Login/signUP</a>
+                <a class="profile" href="#">Profile</a>
+
+            </div>
+
+            <div id="toggle">
+                <button id="sun"><i class=" fa-solid fa-sun"></i></button>
+                <button id="moon"> <i class="fa-regular fa-moon"></i></button>
+            </div>
+        </nav>
+
+        <!--  ye jo main wali class h ye tb open hoti h jb ye mobile phone pr webpage open ho -->
+        <div class="main">
+            <div class="box1">
+                <div class="links">
+                    <a id="home" href="#home">Home</a>
+                    <a id="aabout" href="#about">About</a>
+                    <a id="login-signup" href="#">Login/signup</a>
+                    <a id="profile" href="#">Profile</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- Nav Bar End -->
+
+    <!-- Welcome greet when you loin the page  -->
+    <div class="message">
+        <div class="box2">
+            <div id="greet">
+                <div class="welcome">
+                    <i class="fa-solid fa-xmark cross1"></i>
+                    <h1 class="welcometxt">Welcome!</h1>
+                    <p>My friend, to <strong style="color: black; text-decoration: underline;">Taskify</strong> — here
+                        you
+                        can add your daily tasks!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login popup -->
+    <div id="createacc" class="box3">
+        <div class="container">
+            <div id="login">
+                <form class="loginform">
+                    <i class="fa-solid fa-xmark cross2"></i>
+                    <h1 class="text-center mb-4">Login</h1>
+
+                    <label for="loginemail">E-mail:</label>
+                    <span id="emailError">Email-Error!</span>
+                    <input id="loginemail" type="email" placeholder="Enter your E-mail!">
+
+                    <label for="loginpassword">Password:</label>
+                    <span id="passwordError">Password-Error!</span>
+                    <div class="password-field">
+                        <input class="Password" id="loginpassword" type="password" placeholder="Enter your Password!">
+                        <i class="fa-solid fa-eye eye-show"></i>
+                        <i class="fa-solid fa-eye-slash eye-hide"></i>
+                    </div>
+
+                    <input id="Submit" type="submit" value="Login">
+
+                    <p class="lasttext">Don't have an account? <a id="signUP" href="#">SignUp</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- signup page pop up -->
+    <div class="box4">
+        <div class="container2">
+            <div id="signUpPage">
+                <form class="signUpForm" autocomplete="on">
+
+                    <i class="fa-solid fa-xmark cross3"></i>
+                    <h1 class="text-center mb-4">signUP</h1>
+
+                    <label for="username">User-name:</label>
+                    <span id="UsernameError">Username-Error!</span>
+                    <input id="username" type="text" placeholder="Enter your Name!">
+
+                    <label for="signupEmail">E-mail:</label>
+                    <span id="EmailError">Email-Error!</span>
+                    <input id="signupEmail" type="email" placeholder="Enter your E-mail!">
+
+
+                    <label for="signupPassword">Password:</label>
+                    <span id="PasswordError">Password-Error!</span>
+                    <div class="password-field">
+                        <input class="Password" id="signupPassword" type="password" placeholder="Enter your Password!">
+                        <i class="fa-solid fa-eye eye-show"></i>
+                        <i class="fa-solid fa-eye-slash eye-hide "></i>
+                    </div>
+
+                    <label for="Conform-password">Conform-Password:</label>
+                    <span id="ConformPasswordError">Password-Error!</span>
+                    <div class="password-field">
+                        <input class="Password" id="conform-password" type="password"
+                            placeholder="Enter your Password!">
+                        <i class="fa-solid fa-eye eye-show"></i>
+                        <i class="fa-solid fa-eye-slash eye-hide"></i>
+                    </div>
+
+
+                    <input id="submit" type="submit" value="signUp">
+
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- main work start here -->
+
+
+    <div id="parent">
+
+        <div class="text1">A better online to-
+            <br> do list app for work
+        </div>
+
+        <div class="text2">
+            <p><strong>Taskify</strong> makes it easier for your daily plans by using online to-do lists. </p>
+            <p> Add your task When login ⬇️ </p>
+        </div>
+        <div class="text3"><button id="getStarted">Get started</button></div>
+    </div>
+
+
+
+    <!-- Task Input Section -->
+    <div id="task-section" class="addtask">
+
+        <h2>Add Your Task</h2>
+
+        <div class="input-area">
+            <input id="taskInput" type="text" placeholder="Enter your task here...">
+            <button id="addTaskBtn">Add</button>
+        </div>
+
+        <p class="note">
+            Go to <strong class="profilePage">Profile Page</strong> to see your saved tasks.
+        </p>
+    </div>
+
+
+    <div class="profile_page">
+
+        <h1 id="welcomeHeading" style="color: white;  text-align: center; margin-top: 20px;"></h1>
+
+        <div id="profilePageBox">
+            <h1>Your Saved Tasks</h1>
+            <ul id="taskList" class="task-list"></ul>
+        </div>
+        <div id="homebtn"><button class="back"> Back to home </button></div>
+
+        <div class="D"><button id="D">Delete account</button></div>
+    </div>
+
+
+
+
+    <div id="image">
+
+        <img class="img" src="Flash.jpg" alt="this is an image!">
+
+    </div>
+
+    <section id="about">
+        <div class="about">
+
+            <h1>about - taskify</h1>
+            <p>Welcome to <strong>Taskify</strong> – your simple yet powerful to-do companion.</p>
+
+            <p> <strong>Taskify</strong> is more than just a to-do list app—it’s your personal productivity partner. In today’s fast-paced
+                world, staying organized and focused can feel overwhelming. We built Taskify with one simple belief:
+                productivity should be effortless, not stressful.</p>
+
+            <p>At its core, <strong>Taskify</strong> is about more than lists. It’s about      creating habits, celebrating achievements, and
+                helping you move closer to your goals—one step at a time. With Taskify by your side, productivity feels
+                lighter, and success feels closer.</p>
+
+            <p>✨<strong>Taskify:</strong>  Organize today, achieve tomorrow.</p>
+
+        </div>
+    </section>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

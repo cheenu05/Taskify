@@ -1,0 +1,684 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: whitesmoke;
+  font-family: "Merriweather";
+  text-transform: capitalize;
+  overflow-x: hidden;
+}
+
+#toggle {
+  color: white;
+  background-color: black;
+  border-radius: 20px;
+  display: flex;
+  height: 30px;
+  margin: 5px;
+}
+
+#sun {
+  color: white;
+  background-color: transparent;
+  border: none;
+  display: none;
+  text-align: center;
+}
+
+#moon {
+  color: white;
+  background-color: transparent;
+  border: none;
+  text-align: center;
+
+}
+
+#navigation {
+
+  background-color: #08474D;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100vw;
+  padding-top: 1vh;
+
+}
+
+.navbtn {
+  border: none;
+  background-color: transparent;
+  display: none;
+  margin: 4px;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.navbtn2 {
+  border: none;
+  background-color: transparent;
+  display: none;
+  font-size: 25px;
+  margin: 5px 0px 5px 0px;
+  text-decoration: none;
+  z-index: 1;
+}
+
+#links {
+  display: flex;
+
+}
+
+#links a {
+  font-size: 16px;
+  color: #F5F5DC;
+  text-decoration: none;
+  padding: 0.7vw 6vw 0.7vw 6vw;
+}
+
+.profile {
+  display: none;
+}
+
+@media(max-width : 900px) {
+  #links {
+    margin-top: 5px;
+  }
+
+  #links a {
+    font-size: 12px;
+  }
+
+}
+
+
+
+/* ye main class toggle krti h mobile phone me show krne ke liye
+ */
+
+.main {
+  display: none;
+}
+
+.box1 {
+  align-items: center;
+  background-color: #0b4d53;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 5px;
+  width: 95vw;
+}
+
+.links a {
+
+  color: #F5F5DC;
+  display: flex;
+  font-size: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+#home,
+#aabout,
+#profile {
+  padding: 0px 0px 10px 30px;
+}
+
+#login-signup {
+  padding: 0px 0px 10px 10px;
+}
+
+#profile {
+  display: none;
+}
+
+
+@media (max-width :700px) {
+
+  #navigation {
+    justify-content: space-between;
+  }
+
+  .navbtn {
+    display: initial;
+  }
+
+  .navbtn2 {
+    display: none;
+  }
+
+  #links {
+    display: none;
+  }
+
+
+
+}
+
+/* navbar style end  */
+
+/* login page start */
+
+
+.box3 {
+  display: none;
+}
+
+#createacc .container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#login {
+  background: #08474D;
+  color: #F5F5DC;
+  border-radius: 10px;
+  padding: 2rem;
+  width: 350px;
+  position: relative;
+}
+
+#login label {
+  font-size: 14px;
+}
+
+#login input {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid grey;
+}
+
+#Submit {
+  background-color: #F5F5DC;
+  color: #08474D;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field i {
+  color: black;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+#emailError,
+#passwordError {
+  color: red;
+  display: none;
+  font-size: 12px;
+}
+
+/* Cross */
+.cross2 {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* Greet */
+.message {
+  display: none;
+}
+
+.box2 {
+  display: flex;
+  justify-content: center;
+
+}
+
+.cross1 {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#greet .welcome {
+  margin-top: 20px;
+  background: #08474D;
+  color: #F5F5DC;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.welcometxt {
+  font-size: 2rem;
+}
+
+.lasttext {
+  font-size: 12px;
+  margin-top: 1rem;
+}
+
+.lasttext a {
+  color: grey;
+}
+
+
+@media (max-width: 700px) {
+
+  #login {
+    width: 90%;
+  }
+
+  #greet .welcome {
+    width: 90vw;
+  }
+
+}
+
+/* signup page  start */
+
+.box4 {
+  display: none;
+}
+
+.container2 {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#signUpPage {
+  background: #08474D;
+  color: #F5F5DC;
+  border-radius: 10px;
+  padding: 2rem;
+  width: 350px;
+  position: relative;
+}
+
+#signUpPage label {
+  font-size: 14px;
+}
+
+#signUpPage input {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid grey;
+}
+
+#submit {
+  background-color: #F5F5DC;
+  color: #08474D;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+#EmailError,
+#PasswordError,
+#UsernameError,
+#ConformPasswordError {
+  color: red;
+  display: none;
+  font-size: 12px;
+}
+
+.cross3 {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+@media (max-width: 700px) {
+
+  #signUpPage {
+    width: 90%;
+  }
+
+}
+
+/*  maiin page style */
+
+
+#parent {
+  display: grid;
+  justify-content: center;
+  background-color: rgba(211, 211, 211, 0.506);
+  width: 100vw;
+  margin-top: 20px;
+}
+
+.text1 {
+  text-transform: none;
+  font-size: 80px;
+  text-align: center;
+  line-height: 80px;
+}
+
+.text2 {
+  padding-top: 20px;
+  font-size: 20px;
+  text-align: center;
+  text-transform: none;
+}
+
+.text3 {
+  display: flex;
+  justify-content: center;
+}
+
+.text3>button {
+
+  display: none;
+  background-color: black;
+  color: #F5F5DC;
+  border: 1px solid #F5F5DC;
+  border-radius: 20px;
+  padding: 5px;
+  width: 120px;
+
+}
+
+@media (max-width:700px) {
+  .text1 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .text2 {
+    font-size: 14px;
+    padding-top: 10px;
+  }
+}
+
+@media (max-width : 400px) {
+  #parent {
+    background-color: rgba(211, 211, 211, 0.168);
+  }
+
+  .text2 {
+    font-size: 10px;
+  }
+}
+
+/* end */
+
+
+/* input */
+
+/* Task Section Container */
+.addtask {
+  display: none;
+}
+
+#task-section {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffe3;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#task-section h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Input + Button area */
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #0b4d53;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-area input:focus {
+  border-color: #0b4d53;
+  background: #f0f8ff;
+}
+
+.input-area button {
+  padding: 10px 18px;
+  border: none;
+  background: #0b4d53;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-area button:hover {
+  background: #0056b3;
+}
+
+/* Small note text */
+.note {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #666;
+}
+
+.note .profilePage {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.note .profilePage:hover {
+  text-decoration: underline;
+}
+
+/* end */
+
+/* profile page */
+
+.profile_page {
+  display: none;
+  font-family: Arial, sans-serif;
+  background: rgb(0, 0, 0);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+#profilePageBox {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #08474D;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#profilePageBox>h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #F5F5DC;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  background: whitesmoke;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #007bff;
+  transition: 0.3s;
+}
+
+.task-item:hover {
+  background: #f0f8ff;
+  transform: scale(1.02);
+}
+
+.task-item.empty {
+  text-align: center;
+  color: #888;
+  border-left: none;
+}
+
+.task-text {
+  flex: 1;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn.edit {
+  background: rgba(103, 148, 212, 0.676);
+  color: #222;
+}
+
+.btn.edit:hover {
+  background: rgb(103, 148, 212);
+}
+
+.btn.delete {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn.delete:hover {
+  background: #c82333;
+}
+
+/* home btn */
+
+#homebtn {
+  text-align: center;
+}
+
+#homebtn>button {
+  width: 180px;
+  padding: 10px;
+  font-size: 20px;
+  background-color: #F5F5DC;
+  border: 1px solid #08474D;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #08474D;
+  font-weight: bold;
+}
+
+
+.D {
+  margin-top: 20px;
+  text-align: center;
+  width: 100vw;
+}
+
+#D {
+  color: #4d0808;
+  font-weight: bold;
+  width: 180px;
+  padding: 10px;
+  font-size: 20px;
+  background-color: #F5F5DC;
+  border: 1px solid #08474D;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+/* image container  */
+#image {
+
+  background-color: rgba(0, 0, 0, 0.131);
+  margin-top: 20px;
+  display: flex;
+  align-self: center;
+  justify-content: center;
+  width: 100vw;
+}
+
+.img {
+
+  width: 100vw;
+}
+
+/* about */
+.about {
+  width: 100%;
+  margin-top: 30px;
+  background-color: rgba(211, 211, 211, 0.506);
+  padding: 20px;
+}
+
+.about>h1 {
+  color: #08474D;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+@media (max-width : 700px) {
+  .about>h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .about>p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width : 400px) {
+  .about {
+    background-color: rgba(211, 211, 211, 0.168);
+  }
+
+}
